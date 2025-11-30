@@ -186,8 +186,7 @@ const POS = () => {
                       {/* Product Image */}
                       <div className="product-image-wrapper">
                         {product.image_url ? (
-                          <Card.Img
-                            variant="top"
+                          <img
                             src={product.image_url}
                             alt={product.name}
                             className="product-image"
